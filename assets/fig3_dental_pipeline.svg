@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 264" width="1040" height="264" role="img" aria-labelledby="t d">
+  <title id="t">Fig 3 — Seven-Class Dental Classification &amp; Grouping Pipeline</title>
+  <desc id="d">Four-stage diagram covering multi-source assembly, SHA-256 and MIO prefix grouping, fixed 50:50 EfficientNet-B3 plus frozen SigLIP 2 fusion, and class-level audit.</desc>
+  <style>
+    .kicker { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #9b2c2c; letter-spacing: 0.08em; }
+    .fig-title { font: 700 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #171614; }
+    .panel-title { font: 700 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #171614; }
+    .panel-sub { font: 500 10px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #5c5951; }
+    .label { font: 600 10.8px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #3c3a35; }
+    .label-sm { font: 500 9.6px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #5c5951; }
+    .mono { font: 600 10.2px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #171614; }
+    .mono-sm { font: 500 9.2px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #5c5951; }
+    .mono-crim { font: 700 10.2px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #9b2c2c; }
+    .mono-teal { font: 700 10.2px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #1b5e57; }
+    .caption { font: 500 9.8px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #5c5951; }
+  </style>
+  <rect x="0.75" y="0.75" width="1038.5" height="262.5" rx="10" fill="#fcfbf8" stroke="#d8d3c8" stroke-width="1.5"/>
+
+  <text x="30" y="30" class="kicker">FIG. 3  |  SEVEN-CLASS METHODOLOGY &amp; FIXED 50:50 FUSION ARCHITECTURE (§2.1–§2.5)</text>
+  <text x="30" y="52" class="fig-title">Exact-Copy Grouping, Three-Seed EfficientNet-B3 Ensemble, and Frozen SigLIP 2 Head</text>
+  <line x1="30" y1="64" x2="1010" y2="64" stroke="#d8d3c8" stroke-width="1"/>
+  <rect x="30" y="80" width="224" height="146" rx="6" fill="#f6f3ec" stroke="#1b5e57" stroke-width="1.4"/>
+  <rect x="30" y="80" width="224" height="24" rx="5" fill="#e3eeec"/>
+  <rect x="30" y="98" width="224" height="6" fill="#e3eeec"/>
+  <text x="42" y="96" style="font:700 9.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#1b5e57;letter-spacing:0.06em;">STAGE 01</text>
+  <text x="42" y="124" class="panel-title" style="font-size:12px;">Multi-Source Assembly</text>
+  <text x="42" y="143.0" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">16,947 input records</text>
+  <text x="42" y="156.5" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• 2 Kaggle oral sets</text>
+  <text x="42" y="170.0" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• 313 MIO gingivitis</text>
+  <text x="42" y="183.5" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• 225 MIO healthy gingiva</text>
+  <text x="42" y="197.0" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• Periodontitis excluded</text>
+  <text x="42" y="210.5" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">7 mutually exclusive labels</text>
+  <line x1="258" y1="153.0" x2="277" y2="153.0" stroke="#171614" stroke-width="1.8"/>
+  <polygon points="277,148.5 283,153.0 277,157.5" fill="#171614"/>
+  <rect x="282" y="80" width="224" height="146" rx="6" fill="#f6f3ec" stroke="#2b547e" stroke-width="1.4"/>
+  <rect x="282" y="80" width="224" height="24" rx="5" fill="#e6ecf3"/>
+  <rect x="282" y="98" width="224" height="6" fill="#e6ecf3"/>
+  <text x="294" y="96" style="font:700 9.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#2b547e;letter-spacing:0.06em;">STAGE 02</text>
+  <text x="294" y="124" class="panel-title" style="font-size:12px;">Hash &amp; Prefix Grouping</text>
+  <text x="294" y="143.0" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">Transitive group links</text>
+  <text x="294" y="156.5" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• Exact SHA-256 file hash</text>
+  <text x="294" y="170.0" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• Leading MIO num prefix</text>
+  <text x="294" y="183.5" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• 393 mixed grps (-2,289)</text>
+  <text x="294" y="197.0" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• 14,658 kept (10,774 grps)</text>
+  <text x="294" y="210.5" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">80/10/10 stratified split</text>
+  <line x1="510" y1="153.0" x2="529" y2="153.0" stroke="#171614" stroke-width="1.8"/>
+  <polygon points="529,148.5 535,153.0 529,157.5" fill="#171614"/>
+  <rect x="534" y="80" width="224" height="146" rx="6" fill="#f6f3ec" stroke="#8a6220" stroke-width="1.4"/>
+  <rect x="534" y="80" width="224" height="24" rx="5" fill="#f4ece0"/>
+  <rect x="534" y="98" width="224" height="6" fill="#f4ece0"/>
+  <text x="546" y="96" style="font:700 9.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#8a6220;letter-spacing:0.06em;">STAGE 03</text>
+  <text x="546" y="124" class="panel-title" style="font-size:12px;">Fixed 50:50 Fusion</text>
+  <text x="546" y="143.0" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">No test weight search</text>
+  <text x="546" y="156.5" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• 3× EffNet-B3 (42,7,2026)</text>
+  <text x="546" y="170.0" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">  16 ep, OneCycle, 4-TTA</text>
+  <text x="546" y="183.5" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• Frozen SigLIP 2 base</text>
+  <text x="546" y="197.0" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">  L2-norm + LogReg C=1.0</text>
+  <text x="546" y="210.5" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">Arithmetic mean (50:50)</text>
+  <line x1="762" y1="153.0" x2="781" y2="153.0" stroke="#171614" stroke-width="1.8"/>
+  <polygon points="781,148.5 787,153.0 781,157.5" fill="#171614"/>
+  <rect x="786" y="80" width="224" height="146" rx="6" fill="#f6f3ec" stroke="#9b2c2c" stroke-width="1.4"/>
+  <rect x="786" y="80" width="224" height="24" rx="5" fill="#f5e4e4"/>
+  <rect x="786" y="98" width="224" height="6" fill="#f5e4e4"/>
+  <text x="798" y="96" style="font:700 9.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#9b2c2c;letter-spacing:0.06em;">STAGE 04</text>
+  <text x="798" y="124" class="panel-title" style="font-size:12px;">Class-Level Audit</text>
+  <text x="798" y="143.0" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">1,458-image test split</text>
+  <text x="798" y="156.5" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• Acc: 97.53% → 97.81%</text>
+  <text x="798" y="170.0" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• Macro F1: .8796 → .9406</text>
+  <text x="798" y="183.5" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• Healthy: 4/22 → 16/22</text>
+  <text x="798" y="197.0" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• MIO ging: 17 G / 7 H</text>
+  <text x="798" y="210.5" style="font:500 9.4px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">7-class weights private*</text>
+  <text x="30" y="246" class="caption">*Per manuscript Declarations, 7-class split manifest, code &amp; weights are private; this repo hosts the earlier 6-class B0 baseline code (.1172.v1).</text>
+</svg>

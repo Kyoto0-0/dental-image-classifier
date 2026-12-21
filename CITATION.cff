@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this codebase or reference the dental classification lineage, please cite the appropriate preprint below."
+title: "Beyond Disease-Only Classification: Combining EfficientNet-B3 and SigLIP 2 to Recognise Healthy Gingiva and Six Oral Conditions (and Six-Class Baseline Code)"
+type: software
+authors:
+  - family-names: "Shaik"
+    given-names: "Amanath Basha"
+    orcid: "https://orcid.org/0009-0000-7176-9114"
+version: "2.0.0"
+date-released: "2026-12-03"
+doi: "10.20944/preprints202612.0350.v1"
+license: MIT
+repository-code: "https://github.com/Kyoto0-0/dental-image-classifier"
+url: "https://shambasha.netlify.app/"
+preferred-citation:
+  type: article
+  title: "Beyond Disease-Only Classification: Combining EfficientNet-B3 and SigLIP 2 to Recognise Healthy Gingiva and Six Oral Conditions"
+  year: 2026
+  month: 12
+  doi: "10.20944/preprints202612.0350.v1"
+  url: "https://doi.org/10.20944/preprints202612.0350.v1"
+  journal: "Preprints.org (not peer-reviewed)"
+  authors:
+    - family-names: "Shaik"
+      given-names: "Amanath Basha"
+      orcid: "https://orcid.org/0009-0000-7176-9114"
+references:
+  - type: article
+    title: "Overall Accuracy Hides Class-Level Errors: A Six-Class EfficientNet-B0 Classifier for Intraoral Photographs"
+    year: 2026
+    month: 11
+    doi: "10.20944/preprints202611.1172.v1"
+    url: "https://doi.org/10.20944/preprints202611.1172.v1"
+    journal: "Preprints.org (not peer-reviewed)"
+    authors:
+      - family-names: "Shaik"
+        given-names: "Amanath Basha"
+        orcid: "https://orcid.org/0009-0000-7176-9114"
