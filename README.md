@@ -7,10 +7,11 @@
 [![7-Class Preprint (.0350.v1)](https://img.shields.io/badge/7--Class%20Preprint-10.20944%2Fpreprints202612.0350.v1-1b5e57?style=flat-square)](https://doi.org/10.20944/preprints202612.0350.v1)
 [![6-Class Preprint (.1172.v1)](https://img.shields.io/badge/6--Class%20Preprint-10.20944%2Fpreprints202611.1172.v1-2b547e?style=flat-square)](https://doi.org/10.20944/preprints202611.1172.v1)
 [![MIO v2 Dataset (Zenodo)](https://img.shields.io/badge/MIO%20v2%20Dataset-10.5281%2Fzenodo.22047269-8a6220?style=flat-square)](https://doi.org/10.5281/zenodo.22047269)
+[![Code Archive (Zenodo)](https://img.shields.io/badge/Code%20DOI-10.5281%2Fzenodo.25653686-2b547e?style=flat-square)](https://doi.org/10.5281/zenodo.25653686)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--7176--9114-52524e?style=flat-square)](https://orcid.org/0009-0000-7176-9114)
 [![Portfolio](https://img.shields.io/badge/Portfolio-shambasha.netlify.app-171614?style=flat-square)](https://shambasha.netlify.app/)
 
-[7-Class Preprint (DOI)](https://doi.org/10.20944/preprints202612.0350.v1) · [6-Class Preprint (DOI)](https://doi.org/10.20944/preprints202611.1172.v1) · [MIO v2 Dataset](https://doi.org/10.5281/zenodo.22047269) · [Portfolio](https://shambasha.netlify.app/) · [ORCID](https://orcid.org/0009-0000-7176-9114)
+[7-Class Preprint (DOI)](https://doi.org/10.20944/preprints202612.0350.v1) · [6-Class Preprint (DOI)](https://doi.org/10.20944/preprints202611.1172.v1) · [MIO v2 Dataset](https://doi.org/10.5281/zenodo.22047269) · [Zenodo Code DOI](https://doi.org/10.5281/zenodo.25653686) · [Portfolio](https://shambasha.netlify.app/) · [ORCID](https://orcid.org/0009-0000-7176-9114)
 
 </div>
 
@@ -165,7 +166,7 @@ python train.py
 
 Key sources: Shaik (2026) six-class preprint [`10.20944/preprints202611.1172.v1`](https://doi.org/10.20944/preprints202611.1172.v1); Izquierdo Vega et al. MIO v2 [`10.5281/zenodo.22047269`](https://doi.org/10.5281/zenodo.22047269); Pintado-Brito et al. (*BioMedInformatics* 2026;6(4):43); Tan & Le (2019, EfficientNet); Tschannen et al. (2025, SigLIP 2); Kaggle `miraosama/oral-diseases-dataset` and `jhirshaikh/oral-image-dataset`.
 
-See [`CITATION.cff`](CITATION.cff) or use the GitHub **Cite this repository** sidebar widget.
+See [`CITATION.cff`](CITATION.cff) or use the GitHub **Cite this repository** sidebar widget. Software archive DOI: [`10.5281/zenodo.25653686`](https://doi.org/10.5281/zenodo.25653686).
 
 <details>
 <summary>BibTeX — Both Preprints (Not Peer-Reviewed; Separate Records)</summary>
